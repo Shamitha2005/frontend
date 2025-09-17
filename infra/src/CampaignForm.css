@@ -1,0 +1,73 @@
+.campaign-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.campaign-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+}
+
+.campaign-form input,
+.campaign-form textarea,
+.campaign-form select {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.campaign-form button {
+  padding: 0.75rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.campaign-form button:disabled {
+  background: #aaa;
+}
+
+.campaign-list {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.campaign-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.campaign-list li {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.error {
+  color: #d00;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .campaign-form-container {
+    max-width: 100%;
+    padding: 0.5rem;
+  }
+  .campaign-form, .campaign-list {
+    padding: 1rem;
+  }
+}
